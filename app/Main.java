@@ -3,6 +3,7 @@ import java.util.Random;
 
 public class Main {
     static void main(String[] args){
+
         int[] array = new int[20];
         Random random = new Random();
 
